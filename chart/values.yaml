@@ -1,0 +1,14 @@
+---
+replicas: 1
+
+image:
+  repository: arnaudmorin/cat-api
+  tag: "latest"
+
+service:
+  port: 8080
+
+ingress:
+  enabled: true
+  host: cat.api.local
+  className: traefik
