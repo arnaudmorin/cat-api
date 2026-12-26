@@ -23,6 +23,12 @@ or use docker compose:
 docker compose up -d
 ```
 
+or, to build the image locally instead of pulling it:
+
+```bash
+docker compose up -d --build
+```
+
 # Enjoy
 Enjoy by browsing:
 

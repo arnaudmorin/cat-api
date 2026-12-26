@@ -1,5 +1,6 @@
 services:
   cat-api:
+    build: .
     image: arnaudmorin/cat-api:latest
     container_name: cat-api
     restart: unless-stopped
